@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DETIK KOMPUTER — Service Laptop, Printer & Komputer, dan jual beli laptop second </title>
+  <meta name="description" content="DETIK KOMPUTER melayani service laptop, printer, komputer/PC, instalasi software, upgrade hardware dan jaringan, lokasi di Pasir Putih, Peureulak, Aceh Timur." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (bersih, modern & ringan) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- File CSS Utama -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ==================================================
+       TOP BAR INFORMASI (Seperti Referensi)
+       ================================================== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-tag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Pasir Putih, Kec. Peureulak, Aceh Timur
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-info">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Senin – Sabtu: 09.00 – 17.00 WIB (Minggu Libur). Konsultasi via WhatsApp: <a href="https://wa.me/6289521337456" target="_blank" rel="noopener noreferrer">+62 895-2133-7456</a>
+        </span>
+        <span class="live-status-pill" id="topbar-status" aria-live="polite">Memeriksa status...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================
+       HEADER & NAVIGASI UTAMA (Glassmorphism 3D)
+       ================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-logo" aria-label="DETIK KOMPUTER Beranda">
+        <div class="brand-icon-3d">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+            <path d="m9 10 2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">DETIK <strong>KOMPUTER</strong></span>
+          <span class="brand-sub">Laptop • Printer • Komputer</span>
+          <span class="brand-sub">(Jual Beli Second dan baru)</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Menu Utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang & Visi</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
+        <a href="#galeri" class="nav-link">Galeri Service</a>
+        <a href="#ulasan" class="nav-link">Ulasan</a>
+        <a href="#lokasi" class="nav-link">Lokasi & Jam</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#lokasi" class="btn btn-teal btn-sm">
+          Kunjungi Toko
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================================================
+         HERO SECTION (Background Foto Toko Landscape)
+         Ganti foto latar di: assets/images/hero/hero-toko.jpg
+         ================================================== -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img src="assets/images/hero/hero-toko.jpg" alt="Tampak Depan Toko DETIK KOMPUTER" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-glass-box reveal">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            MITRA SERVICE PERANGKAT SOFTWARE DAN HARDWARE TERPERCAYA DI WILAYAH PEUREULAK, RANTO PEUREULAK DAN SEKITARNYA.
+          </div>
+          <h1 class="hero-title">
+            <span class="text-gradient">DETIK KOMPUTER</span><br />
+            Solusi Service Laptop, Printer &amp; Komputer
+          </h1>
+          <p class="hero-desc">
+            Penanganan cepat, diagnosa akurat, dan pengerjaan rapi untuk segala kebutuhan perbaikan laptop, printer, komputer dan lainnya, hingga optimasi sistem demi kepuasan dan kenyamanan perangkat Anda.
+          </p>
+          <div class="hero-buttons">
+            <a href="#layanan" class="btn btn-teal btn-3d">
+              Lihat Daftar Layanan
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#lokasi" class="btn btn-glass btn-3d">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Cek Lokasi &amp; Jam Buka
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         3 KARTU KEUNGGULAN 3D (Mengambang di Bawah Hero)
+         ================================================== -->
+    <section class="highlights-section">
+      <div class="container">
+        <div class="highlights-grid">
+          <article class="highlight-card tilt-3d reveal">
+            <div class="highlight-icon-3d">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div class="highlight-body">
+              <h3>Pengerjaan Teliti &amp; Profesional</h3>
+              <p>Ditangani dengan prosedur pengecekan menyeluruh agar masalah tuntas hingga ke akar kerusakan.</p>
+            </div>
+          </article>
+
+          <article class="highlight-card tilt-3d reveal">
+            <div class="highlight-icon-3d">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div class="highlight-body">
+              <h3>Transparan &amp; Sesuai Kebutuhan</h3>
+              <p>Estimasi kerusakan dan biaya dijelaskan secara terbuka sebelum pengerjaan dimulai, tanpa biaya tersembunyi.</p>
+            </div>
+          </article>
+
+          <article class="highlight-card tilt-3d reveal">
+            <div class="highlight-icon-3d">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="highlight-body">
+              <h3>Respon Cepat &amp; Bergaransi</h3>
+              <p>Mengutamakan efisiensi waktu pengerjaan sekaligus memastikan perangkat kembali optimal seperti baru.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         TENTANG KAMI, VISI & MISI DETIK KOMPUTER
+         ================================================== -->
+    <section class="section about-section" id="tentang">
+      <div class="container about-grid">
+        <!-- Kolom Foto Toko / Workshop -->
+        <div class="about-media reveal">
+          <div class="about-img-frame-3d">
+            <img src="assets/images/tentang/workshop-toko.jpg" alt="Meja Kerja dan Peralatan Service DETIK KOMPUTER" loading="lazy" />
+          </div>
+          <div class="floating-badge-3d">
+            <div class="floating-badge-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <strong>Kepuasan Utama</strong>
+              <span>Service Terpercaya</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Deskripsi + Visi Misi -->
+        <div class="about-content reveal">
+          <span class="section-eyebrow">TENTANG DETIK KOMPUTER</span>
+          <h2 class="section-title">Memberikan Layanan Service Terbaik untuk Setiap Perangkat Anda</h2>
+          <p class="section-lead">
+            <strong>DETIK KOMPUTER</strong> hadir di Peureulak, dan Ranto Peureulak, Aceh Timur sebagai pusat layanan perbaikan dan perawatan laptop, printer, serta komputer dan lainnya. Kami berkomitmen menghadirkan solusi yang terbaik, ramah di kantong, dan berorientasi penuh pada kepuasan pelanggan.
+          </p>
+
+          <!-- Kartu Visi -->
+          <div class="vm-card vm-visi">
+            <div class="vm-icon-3d">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Visi</h3>
+              <p>
+                Menjadi pusat layanan service laptop, printer, dan komputer yang paling terpercaya, unggul dalam kualitas pengerjaan, serta menjadi pilihan utama masyarakat dalam menjaga performa perangkat teknologi mereka.
+              </p>
+            </div>
+          </div>
+
+          <!-- Kartu Misi -->
+          <div class="vm-card vm-misi">
+            <div class="vm-icon-3d">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <div>
+              <h3>Misi</h3>
+              <ul class="misi-list">
+                <li>Memberikan layanan perbaikan yang tepat sasaran sesuai kebutuhan dan keluhan setiap pelanggan.</li>
+                <li>Menjaga kejujuran diagnosa, transparansi biaya, serta penggunaan suku cadang yang berkualitas.</li>
+                <li>Bekerja dengan teliti, rapi, dan tepat waktu untuk memastikan kepuasan maksimal dari setiap hasil service.</li>
+                <li>Memberikan edukasi perawatan perangkat serta pelayanan yang ramah sebelum maupun sesudah pengerjaan.</li>
+                <li>Terus meningkatkan kemampuan teknisi melalui pelatihan dan pembaruan pengetahuan agar selalu mengikuti perkembangan teknologi.</li>
+                <li>Memastikan pelanggan puas dengan service yang kami berikan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         LAYANAN KAMI (Latar Navy Gelap + Kartu 3D Putih)
+         ================================================== -->
+    <section class="section services-section" id="layanan">
+      <div class="container">
+        <div class="section-header center light reveal">
+          <span class="section-eyebrow">LAYANAN UNGGULAN</span>
+          <h2 class="section-title">Layanan Terbaik di DETIK KOMPUTER</h2>
+          <p class="section-lead">
+            Mulai dari kerusakan ringan hingga perbaikan tingkat lanjut, kami siap membantu memulihkan perangkat kerja, belajar, maupun usaha Anda.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Layanan 1 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>
+            </div>
+            <h3>Service Laptop</h3>
+            <p>Perbaikan laptop mati total, layar LCD bergaris/pecah, keyboard error, engsel patah, overheat, hingga servis motherboard.</p>
+            <span class="service-chip">Hardware &amp; Board</span>
+          </article>
+
+          <!-- Layanan 2 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </div>
+            <h3>Service Printer</h3>
+            <p>Mengatasi tinta macet/bergaris, head cleaning, resetter blinking, paper jam, ganti roll penarik kertas, dan pasang sistem infus.</p>
+            <span class="service-chip">Epson • Canon • HP • Brother</span>
+          </article>
+
+          <!-- Layanan 3 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Service Komputer &amp; Rakit PC</h3>
+            <p>Perbaikan PC kantor/rumah tidak tampil, ganti Power Supply, perawatan debu &amp; pasta prosesor, hingga perakitan PC sesuai anggaran.</p>
+            <span class="service-chip">PC Desktop &amp; AIO</span>
+          </article>
+
+          <!-- Layanan 4 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            </div>
+            <h3>Upgrade Hardware</h3>
+            <p>Percepat performa laptop/PC lemot dengan upgrade SSD NVMe/SATA, penambahan RAM, serta penggantian baterai dan charger.</p>
+            <span class="service-chip">Performa Lebih Ngebut</span>
+          </article>
+
+          <!-- Layanan 5 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Instalasi OS &amp; Software</h3>
+            <p>Instal ulang Windows 10/11, driver lengkap, aplikasi perkantoran/desain, pembersihan virus, serta optimasi sistem agar stabil.</p>
+            <span class="service-chip">Windows &amp; Aplikasi</span>
+          </article>
+
+          <!-- Layanan 6 -->
+          <article class="service-card-3d tilt-3d reveal">
+            <div class="service-icon-box">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </div>
+            <h3>Recovery Data &amp; Jaringan</h3>
+            <p>Penyelamatan data terhapus/hardisk bermasalah, perawatan jaringan LAN/WiFi kantor &amp; rumah, serta konsultasi perangkat IT.</p>
+            <span class="service-chip">Backup &amp; Jaringan</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         GALERI PENGERJAAN SERVICE (Slider Otomatis ke Samping)
+         Jumlah foto otomatis mengikuti daftar di js/script.js
+         ================================================== -->
+    <section class="section gallery-section" id="galeri">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">DOKUMENTASI PENGERJAAN</span>
+            <h2 class="section-title">Galeri Aktivitas Service Kami</h2>
+            <p class="section-lead">
+              Cuplikan proses perbaikan laptop, printer, dan komputer di meja kerja DETIK KOMPUTER.
+            </p>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn-3d" id="galeri-prev" aria-label="Geser ke kiri">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="slider-btn-3d" id="galeri-pause" aria-label="Jeda atau lanjutkan animasi" title="Jeda / Putar Otomatis">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" id="pause-icon"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            </button>
+            <button class="slider-btn-3d" id="galeri-next" aria-label="Geser ke kanan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Track Slider Berjalan Otomatis -->
+      <div class="gallery-marquee-wrapper reveal" id="galeri-wrapper">
+        <div class="gallery-track" id="galeri-track">
+          <!-- Foto galeri dimuat otomatis dari js/script.js agar mudah ditambah/dikurangi -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         ULASAN PELANGGAN (Screenshot dari Google Maps)
+         ================================================== -->
+    <section class="section reviews-section" id="ulasan">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">KEPERCAYAAN PELANGGAN</span>
+          <h2 class="section-title">Ulasan Pelanggan di Google Maps</h2>
+          <p class="section-lead">
+            Tangkapan layar ulasan asli dari pelanggan yang telah mempercayakan perbaikan perangkatnya di DETIK KOMPUTER.
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="ulasan-grid">
+          <!-- Foto ulasan Google Maps dimuat otomatis dari js/script.js -->
+        </div>
+
+        <div class="reviews-cta reveal">
+          <a
+            href="https://maps.app.goo.gl/SpcU1654r8WJcWTH9?g_st=ac"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-navy btn-3d"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Lihat Semua Ulasan di Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         LOKASI & JAM OPERASIONAL (Gaya Info Google Maps)
+         ================================================== -->
+    <section class="section location-section" id="lokasi">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">KUNJUNGI KAMI</span>
+          <h2 class="section-title">Alamat Toko &amp; Jam Operasional</h2>
+          <p class="section-lead">
+            Silakan datang langsung ke toko kami untuk pengecekan dan konsultasi perbaikan perangkat Anda.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Kartu Info Alamat & Jam Buka -->
+          <div class="location-card-3d reveal">
+            <div class="gmaps-card-header">
+              <div>
+                <h3>DETIK KOMPUTER</h3>
+                <p class="gmaps-category">Jasa Service Laptop, Printer &amp; Komputer</p>
+              </div>
+              <span class="status-badge-lg" id="card-status">Buka</span>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon-3d">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Alamat Lengkap Toko</span>
+                <p class="info-value">
+                  RV8V+HWM, Pasir Putih, Kec. Peureulak, Kabupaten Aceh Timur, Aceh 24458
+                </p>
+                <span class="info-label">Alamat Kedua</span>
+                <p class="info-value">
+                  Wilayah Ranto Peureulak dan sekitarnya dapat menghubungi kami via WhatsApp untuk service dan konsultasi .
+                </p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon-3d">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="hours-box">
+                <span class="info-label">Jam Operasional</span>
+                <ul class="hours-list" id="hours-list">
+                  <li data-day="1"><span>Senin</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="2"><span>Selasa</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="3"><span>Rabu</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="4"><span>Kamis</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="5"><span>Jumat</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="6"><span>Sabtu</span><strong>09.00 – 17.00 WIB</strong></li>
+                  <li data-day="0" class="day-closed"><span>Minggu</span><strong>Libur / Tutup</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://maps.app.goo.gl/SpcU1654r8WJcWTH9?g_st=ac"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-teal btn-3d btn-full"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                Buka Rute Toko di Google Maps
+              </a>
+            </div>
+          
+
+          <div class="location-actions">
+              <a
+                href="https://maps.app.goo.gl/7mq6U2oth44XRfzt6?g_st=aw"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-teal btn-3d btn-full"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                Lokasi Untuk Wilayah Ranto Peureulak</a>
+            </div>
+          </div>
+          
+
+        
+          <!-- Peta Interaktif Google Maps -->
+          <div class="map-frame-3d reveal">
+            <iframe
+              title="Peta Lokasi DETIK KOMPUTER Peureulak"
+              src="https://maps.app.goo.gl/xhpwsE1ceRGaS3Q87?g_st=aw"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       FOOTER
+       ================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo light">
+          <div class="brand-icon-3d">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+              <path d="m9 10 2 2 4-4"></path>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">DETIK <strong>KOMPUTER</strong></span>
+            <span class="brand-sub">Laptop • Printer • PC Service</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Layanan perbaikan laptop, printer, dan komputer yang mengutamakan kualitas hasil pengerjaan, kejujuran diagnosa, dan kepuasan pelanggan.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menu Cepat</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang &amp; Visi Misi</a></li>
+          <li><a href="#layanan">Daftar Layanan</a></li>
+          <li><a href="#galeri">Galeri Pengerjaan</a></li>
+          <li><a href="#ulasan">Ulasan Pelanggan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Alamat &amp; Jam Buka</h4>
+        <p class="footer-meta">
+          RV8V+HWM, Pasir Putih, Kec. Peureulak,<br />
+          Kabupaten Aceh Timur, Aceh 24458
+        </p>
+        <p class="footer-meta">
+          <strong>Senin – Sabtu:</strong> 09.00 – 17.00 WIB<br />
+          <strong>Minggu:</strong> Libur
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> <strong>DETIK KOMPUTER</strong>. Hak Cipta Dilindungi.</p>
+        <a href="#beranda" class="back-to-top" aria-label="Kembali ke atas">
+          Kembali ke atas ↑
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================================================
+       LIGHTBOX MODAL (Perbesar Foto Galeri & Ulasan)
+       ================================================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau Gambar">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau">&times;</button>
+      <img src="" alt="" id="lightbox-img" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- File JavaScript Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
