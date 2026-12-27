@@ -21,14 +21,40 @@ const DATA_GALERI_SERVICE = [
   },
   {
     src: "assets/images/galeri/service-3.jpg",
-    judul: "Service & Perakitan PC Desktop",
-    deskripsi: "Upgrade SSD, penambahan RAM & perawatan komponen komputer."
+    judul: "Service Bongkar laptop Ganti Keyboard",
+    deskripsi: "Penggantian keyboard laptop rusak, macet, atau tuts tidak berfungsi."
   },
   {
     src: "assets/images/galeri/service-4.jpg",
     judul: "Instalasi OS & Optimasi Sistem",
     deskripsi: "Instalasi Windows, driver lengkap & konfigurasi jaringan."
+  },
+  {
+    src: "assets/images/galeri/service-5.jpg",
+    judul: "Service Printer",
+    deskripsi: "Perbaikan Printer yang mengalami macet tidak muncul warna pada head."
+  },
+  {
+    src: "assets/images/galeri/service-6.jpg",
+    judul: "Pengecekan Laptop Padam",
+    deskripsi: "Pengecekan dan perbaikan laptop yang tidak menyala."
+  },
+  {
+    src: "assets/images/galeri/service-7.jpg",
+    judul: "Pengecekan Laptop Mati Total",
+    deskripsi: "Melakukan pengecekan dan perbaikan laptop yang mati total tidak ada arus."
+  },
+  {
+    src: "assets/images/galeri/service-8.jpg",
+    judul: "Pengecekan Printer padam total",
+    deskripsi: "Melakukan pengecekan pada komponen baterai, kabel power, dan mainboard printer."
+  },
+  {
+    src: "assets/images/galeri/service-9.jpg",
+    judul: "Installasi Windows & Driver",
+    deskripsi: "Instalasi Windows, driver lengkap dengan software pendukung lainnya seperti driver printer, office word, excel, power point dan lainnya."
   }
+  
   // Ingin menambah foto baru? Salin blok { ... }, letakkan fotonya di folder assets/images/galeri/
 ];
 
@@ -45,6 +71,18 @@ const DATA_ULASAN_MAPS = [
   {
     src: "assets/images/ulasan/ulasan-3.jpg",
     label: "Ulasan Pelanggan #3"
+  },
+  {
+    src: "assets/images/ulasan/ulasan-4.jpg",
+    label: "Ulasan Pelanggan #4"
+  },
+  {
+    src: "assets/images/ulasan/ulasan-5.jpg",
+    label: "Ulasan Pelanggan #5"
+  },
+  {
+    src: "assets/images/ulasan/ulasan-6.jpg",
+    label: "Ulasan Pelanggan #6"
   }
   // Tambahkan screenshot ulasan Google Maps lainnya di sini & simpan di folder assets/images/ulasan/
 ];
