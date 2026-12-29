@@ -152,7 +152,7 @@ function initStatusOperasional() {
   const topbarStatus = document.getElementById("topbar-status");
   const cardStatus = document.getElementById("card-status");
 
-  const teksStatus = sedangBuka ? "● Buka Sekarang" : "● Tutup";
+  const teksStatus = sedangBuka ? "● Buka" : "● Tutup";
   const teksCard = sedangBuka ? "Buka • Tutup 17.00" : (day === 0 ? "Libur (Minggu)" : "Tutup • Buka 09.00");
 
   if (topbarStatus) {
